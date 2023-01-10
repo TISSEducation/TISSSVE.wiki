@@ -3,7 +3,9 @@ Hotel management is a business field that is experiencing rapid growth. To be an
 **Table of Contents**
 
 This article will take you through the different courses, qualifications, and different [certificates in hospitality and hotel management](https://sve.tiss.edu/index.php?p=bvoc-programme) needed to pursue hotel management education and help you make an informed decision regarding the same.
-Overview of Hotel Management Education
+
+**Overview of Hotel Management Education**
+
 Hotel management education covers a wide range of topics related to the hospitality industry. Students learn about the business of running a hotel, including front office operations, housekeeping, food and beverage service, and event planning. They also gain important skills in leadership, communication, and customer service. Some hotel management programs offer certificate or diploma options, while others lead to an undergraduate or graduate degree. Many schools offer work-study programs that allow students to gain hands-on experience in the field. The courses needed to complete a hotel management education will vary depending on the program you choose. However, most programs will include classes in subjects such as accounting, finance, business administration, marketing, and human resources. Some programs also offer courses specific to the hospitality industry, such as lodging operations or tourism management.
 
 **Qualifications Needed to Pursue Hotel Management**
@@ -30,16 +32,16 @@ A hotel management certificate is a vocational certificate awarded to students w
  
 Some examples include.
 
-Hospitality management: This course covers topics such as customer service, event planning, and food and beverage management.
+**Hospitality management**: This course covers topics such as customer service, event planning, and food and beverage management.
 Hotel Management: This course focuses specifically on the management and operation of hotels, including topics such as housekeeping, front desk operations, and financial management.
 
-Tourism management: This course covers the management and operation of tourism-related businesses, such as hotels, tour companies, and travel agencies.
+**Tourism management**: This course covers the management and operation of tourism-related businesses, such as hotels, tour companies, and travel agencies.
 Event management: This course teaches students how to plan and execute events, such as weddings, conferences, and corporate events.
 
-Culinary arts: This course covers the principles of cooking and food preparation, as well as the management of food and beverage service.
+**Culinary arts**: This course covers the principles of cooking and food preparation, as well as the management of food and beverage service.
 Food and beverage management: This course focuses specifically on the management and operation of food and beverage service in hotels and other hospitality settings.
 
-Hotel marketing: This course covers marketing strategies and techniques specific to the hotel industry, including online marketing and social media.
+**Hotel marketing**: This course covers marketing strategies and techniques specific to the hotel industry, including online marketing and social media.
 
 Tata Institute of Social Sciences (TISS) Vocational School of Education  located in Mumbai, is a well-known university in India that offers several programs related to hotel management. Options include a Bachelor of Arts in Hospitality and Tourism Management, Master of Arts in Hospitality and Tourism Management, Master of Business Administration in Hospitality Management, and Ph.D. in Hospitality and Tourism Management. 
 To apply to any of these programs at TISS, you will need to meet the necessary academic and other eligibility requirements, and complete the online application process.
