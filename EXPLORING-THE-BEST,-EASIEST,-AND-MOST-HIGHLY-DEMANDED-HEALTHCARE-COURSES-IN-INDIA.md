@@ -6,7 +6,7 @@ Considering the recent global pandemic, healthcare has become a highly sought-af
 
 **Easiest Healthcare courses in India**
 
-**Vocational courses in the Healthcare sector - TISS School of Vocational Education**
+**Vocational courses in the Healthcare sector - [TISS School of Vocational Education](https://sve.tiss.edu/)**
 
 **Healthcare programs - A final wrap up**
 
@@ -34,12 +34,12 @@ Diploma in Radiography: Diploma in Radiography is a two-year course that trains 
 
 **Diploma in Pharmacy**: A diploma in Pharmacy is a two-year course that trains individuals to work as pharmacists or pharmacy technicians.
 
-**Vocational courses in the Healthcare sector - TISS School of Vocational Education**
+**Vocational courses in the Healthcare sector - **
 
 Vocational courses play a crucial role in contributing to the healthcare sector in India. They provide individuals with the skills and knowledge necessary to work in the industry and make a positive impact on the lives of others. These courses are designed to meet the current and future demands of the healthcare industry and provide individuals with the necessary training and certification to succeed. For example, the Diploma in Nursing course is a vocational course that trains individuals to work as auxiliary nurse midwives or health assistants. This course provides students with hands-on training in various aspects of nursing care and prepares them to work in a fast-paced healthcare environment.
 
 Similarly, the Diploma in Pharmacy is a vocational course that trains individuals to work as pharmacists or pharmacy technicians. This course covers pharmacology, pharmaceutical chemistry, and pharmacotherapeutics and prepares individuals to play a vital role in the healthcare industry. Vocational courses in the healthcare sector provide individuals with the necessary skills and knowledge to work in a variety of roles and make a positive impact on the lives of others. They are an excellent way to start a career in the healthcare industry and contribute to the growth and development of the sector.
-The School of Vocational Education at the Tata Institute of Social Sciences (TISS) offers a range of healthcare programs to help individuals build successful careers in this dynamic and growing industry.
+The School of Vocational Education at the Tata Institute of Social Sciences (TISS) offers a range of [Healthcare Programs](https://sve.tiss.edu/index.php?p=bvoc-programme) to help individuals build successful careers in this dynamic and growing industry.
 These are designed to provide students with hands-on training, practical experience, and a strong foundation in the healthcare sector. Some of the additional healthcare programs offered by TISS include:
 
 **B. Voc. in Medical Imaging Technology**: This program trains individuals to work as medical imaging technicians. The program covers radiology, medical imaging equipment, and patient care.
