@@ -34,7 +34,7 @@ Diploma in Radiography: Diploma in Radiography is a two-year course that trains 
 
 **Diploma in Pharmacy**: A diploma in Pharmacy is a two-year course that trains individuals to work as pharmacists or pharmacy technicians.
 
-**Vocational courses in the Healthcare sector - **
+**Vocational courses in the Healthcare sector**
 
 Vocational courses play a crucial role in contributing to the healthcare sector in India. They provide individuals with the skills and knowledge necessary to work in the industry and make a positive impact on the lives of others. These courses are designed to meet the current and future demands of the healthcare industry and provide individuals with the necessary training and certification to succeed. For example, the Diploma in Nursing course is a vocational course that trains individuals to work as auxiliary nurse midwives or health assistants. This course provides students with hands-on training in various aspects of nursing care and prepares them to work in a fast-paced healthcare environment.
 
