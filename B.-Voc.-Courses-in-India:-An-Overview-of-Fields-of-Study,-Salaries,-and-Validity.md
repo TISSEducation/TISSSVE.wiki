@@ -20,7 +20,7 @@ B. Voc. courses are undergraduate degree programs that offer students vocational
 
 B. Voc. courses offer a range of fields of study across various industries. Some popular courses in India include 
 
-**Retail Management**: Retail management is a popular field of study in [B.Voc Courses](https://sve.tiss.edu/index.php?p=bvoc-programme)that focus on the different aspects of managing retail businesses. The course covers retail operations, supply chain management, visual merchandising, and customer relationship management.
+**Retail Management**: Retail management is a popular field of study in [B.Voc Courses](https://sve.tiss.edu/index.php?p=bvoc-programme) that focus on the different aspects of managing retail businesses. The course covers retail operations, supply chain management, visual merchandising, and customer relationship management.
 Hospitality and Tourism: The hospitality and tourism field of study is designed to provide students with knowledge and skills related to the hospitality and tourism industry. This course covers common topics such as hospitality management, tourism operations, event management, and food and beverage management.
 
 **Healthcare Management**: Healthcare management is a field of study that focuses on the management of healthcare organizations. It covers topics such as healthcare administration, healthcare marketing, hospital operations, and healthcare finance.
